@@ -1,0 +1,19 @@
+{
+  "flows": [
+    {"channel": "Meta", "headline": "Stream 1500 shows ad free*", "paywall_opens_on": "Annual £39.99, “Save 16%”, 12 months for 10, after their show’s page", "note": "asks “What do you put on to wind down?” and names the paywall after it: “Put The Great British Bake Off on. No ad breaks*”"},
+    {"channel": "Meta", "headline": "Money can buy happiness", "paywall_opens_on": "Monthly £3.99, after My Shows is filled with Made in Chelsea and the shows they tick", "note": "the free week as Today, Day 6, Day 7 above the plan"},
+    {"channel": "Meta", "headline": "Dance Moms", "paywall_opens_on": "Monthly £3.99, over the player as the first ad break starts", "note": "“Skip this ad break. And every one after it.”, with keep watching with ads one tap away"}
+  ],
+  "prices": {"yearly": "£39.99", "monthly": "£3.99", "trial": "7 days", "source": "UK App Store listing, In-App Purchases (“Channel 4+ Annual Plan”, “Channel 4+ Monthly Plan”); channel4.com/plus"},
+  "today": {"text": "every one of the 17 Meta ads links to channel4.com, and in the app Channel 4+ is one screen for everyone, “Welcome back to Channel 4+”, Monthly £3.99 with a 7-day free trial", "source": "audit_frames"},
+  "asks": ["What do you put on to wind down?", "Made in Chelsea is on your list. What else do you watch?", "Where will you watch Dance Moms?"],
+  "paywall": {"headline": "Put The Great British Bake Off on. No ad breaks*", "uses_answers": true},
+  "rebuild": "each Meta ad opens its own first launch in the app: the ad’s line first, one question, the account after the pick, a first win before the price, and Channel 4+ offered three ways",
+  "ideas": [
+    {"n": 1, "title": "Open on the show or the price the ad sold", "screen": "Arrive", "outcome": "CR +5–10%"},
+    {"n": 2, "title": "Ask for the account after the pick, with your reasons", "screen": "Account", "outcome": "CR +5–10%"},
+    {"n": 3, "title": "Offer Channel 4+ at the first ad break", "screen": "Paywall", "outcome": "CR +10–20%"},
+    {"n": 4, "title": "Lead with the year: 12 months for 10", "screen": "Paywall", "outcome": "ARPU +10–15%"},
+    {"n": 5, "title": "Show the free week, day by day", "screen": "Paywall", "outcome": "CR +5–10%"}
+  ]
+}
